@@ -1047,6 +1047,14 @@ const faqData = [
     "question": "2026 PMP sınavı kaç soru ve kaç dakika?",
     "answer": "Temmuz 2026'da güncellenen PMP sınavı 180 soru ve 240 dakikadır. Güncel sınav koşulları için resmî PMI sayfasını inceleyebilirsiniz.",
     "source": "https://www.pmi.org/certifications/project-management-pmp/"
+  },
+  {
+    "id": "faq-132",
+    "category": "Üyelik",
+    "order": 99,
+    "question": "PMI üyelik ücreti ne kadar?",
+    "answer": "Global PMI üyeliği ve PMI Türkiye Chapter üyeliği ücretleri değişebilir. Güncel tutarları ve varsa vergileri PMI üyelik başvuru ekranından kontrol edin. Türkiye Chapter üyeliği konusunda info@pmi.org.tr üzerinden de bilgi alabilirsiniz.",
+    "source": "https://www.pmi.org/membership"
   }
 ];
 if(typeof window !== 'undefined') window.faqData=faqData;
