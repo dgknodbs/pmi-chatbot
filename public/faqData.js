@@ -1,4 +1,4 @@
-// PMI Türkiye SSS — 6 Aralık 2026: seçili PMP/CAPM bilgileri resmi PMI kaynaklarına göre güncellendi.
+// PMI Türkiye SSS — 6 Aralık 2026: seçili bilgiler resmî PMI kaynaklarıyla karşılaştırıldı. Diğer kayıtlar PMI Türkiye SSS içeriğinden türetilmiştir; kurum içi içerik onayı beklenmektedir.
 const faqData = [
   {
     "id": "faq-001",
@@ -21,7 +21,7 @@ const faqData = [
     "category": "Dergi",
     "order": 3,
     "question": "Proje Yönetim Dünyası dergisine reklam vermek istiyorum. Kiminle görüşmem gerekir?",
-    "answer": "Reklam fiyatları ve reklamın ücretsiz yayımlanmasını içerebilen sponsorluk paketleri için ilgili e-posta adresine mesaj gönderilebilir.",
+    "answer": "Dergi reklamı ve sponsorluk seçenekleri hakkında bilgi almak için info@pmi.org.tr üzerinden ilgili ekibe yönlendirilmenizi isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -29,7 +29,7 @@ const faqData = [
     "category": "Dergi",
     "order": 4,
     "question": "Derginizin basılı haline nasıl abone olabilirim?",
-    "answer": "Abonelik isteği; kişisel bilgiler, adres, telefon, çalışılan kurum ve kurumdaki rol belirtilerek ilgili e-posta adresine iletilebilir.",
+    "answer": "Basılı dergi aboneliğinin güncel durumunu ve başvuru koşullarını öğrenmek için info@pmi.org.tr üzerinden PMI Türkiye ekibine ulaşabilirsiniz. Kişisel bilgilerinizi chatbot'a yazmayın.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -125,8 +125,8 @@ const faqData = [
     "category": "Üyelik",
     "order": 1,
     "question": "PMI Türkiye'ye nasıl üye olabilirim?",
-    "answer": "PMI Global üyeliği satın alındığında kişinin bulunduğu ülkenin yerel temsilciliğine, yani Chapter’a, üyeliği de otomatik başlar. PMI Türkiye Chapter üyeliği aktif hale gelir; ek başvuru veya ödeme gerekmez.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMI üyelik başvurusunda PMI Türkiye Chapter seçeneğini kontrol ederek ekleyin veya aktif olduğunu doğrulayın. Güncel ücret ve üyelik koşulları başvuru ekranında gösterilir. Türkiye Chapter üyeliği hakkında ayrıntılar için PMI Türkiye üyelik sayfasını inceleyebilirsiniz.",
+    "source": "https://www.pmi.org.tr/uyelik/"
   },
   {
     "id": "faq-017",
@@ -197,8 +197,8 @@ const faqData = [
     "category": "Gönüllülük",
     "order": 2,
     "question": "Nasıl gönüllü olabilirim?",
-    "answer": "Gönüllülükle ilgili sorular için PMI Türkiye ile e-posta üzerinden iletişime geçilebilir. PMI TR gönüllü ilanları PMI VRMS sayfasında yayımlanır; ilanlara başvurmak için ücretsiz hesap oluşturmak gerekir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMI'ın Volunteer Engagement Platform (VEP) sayfasından PMI hesabınızla giriş yapın, Türkiye Chapter gönüllü fırsatlarını inceleyin ve uygun ilanlara başvurun. Sorularınız için PMI Türkiye ekibine ulaşabilirsiniz.",
+    "source": "https://www.pmi.org/volunteer/"
   },
   {
     "id": "faq-026",
@@ -237,8 +237,8 @@ const faqData = [
     "category": "Gönüllülük",
     "order": 7,
     "question": "Gönüllü çalışmalarım için en fazla kaç PDU kazanabilirim?",
-    "answer": "PMI talebi inceler ve gönüllülük çalışması karşılığında alınabilecek PDU sayısı konusunda bilgi verir. Genel olarak 3 yıllık dönemde gönüllü faaliyetlerinden kazanılabilecek azami PDU sayısı 25’tir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Üç yıllık dönemde mesleğe katkı (Giving Back) kategorisinin toplam üst sınırı PMP için 25 PDU, CAPM için 6 PDU'dur. Gönüllülük bu kategoride yer alır. Diğer sertifikalarda limitler farklı olabilir; sertifikanıza ait güncel CCR koşullarını kontrol edin.",
+    "source": "https://www.pmi.org/certifications/certification-resources/maintain"
   },
   {
     "id": "faq-031",
@@ -293,8 +293,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 5,
     "question": "PMP sertifikasyon koşulu için gereken eğitimi hangi kurumlardan alabilirim?",
-    "answer": "PMI Yetkili Eğitim İş Ortakları, PMI şubeleri, işveren/şirket sponsorlu programlar, eğitim şirketleri/danışmanlar, kurs sonu değerlendirmesi içeren uzaktan eğitim şirketleri ve üniversite programları kabul edilebilir. PMI şube toplantıları ve kurs sonu değerlendirmesiz kendi kendine öğrenme genellikle kabul edilmez.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-038",
@@ -333,8 +333,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 10,
     "question": "PMI denetlenen adaydan ne beklemektedir?",
-    "answer": "PMI genellikle eğitim, öğretim ve proje tecrübesi belgelerinin basılı kopyalarını ister. Aday belgeleri posta ile gönderir; belgeler uygun görülürse uygunluk kodu ve sınav planlama talimatları gönderilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Denetime seçildiğinizde PMI'ın bildiriminde belirtilen diploma, deneyim doğrulama ve eğitim belgelerini, bildirimin tarif ettiği güncel yöntemle iletin. Başvurunun denetimi tamamlanmadan sertifikasyon süreci ilerlemez. Gönderim yöntemi için doğrudan PMI hesabınızdaki talimatı esas alın.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-043",
@@ -429,24 +429,24 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 22,
     "question": "Gönüllü çalışmalarım için en fazla kaç PDU kazanabilirim?",
-    "answer": "Genel olarak 3 yıllık CCR döneminde gönüllü faaliyetlerinden kazanılabilecek azami PDU sayısı 25’tir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Üç yıllık dönemde mesleğe katkı (Giving Back) kategorisinin toplam üst sınırı PMP için 25 PDU, CAPM için 6 PDU'dur. Gönüllülük bu kategoride yer alır. Diğer sertifikalarda limitler farklı olabilir; sertifikanıza ait güncel CCR koşullarını kontrol edin.",
+    "source": "https://www.pmi.org/certifications/certification-resources/maintain"
   },
   {
     "id": "faq-055",
     "category": "Profesyonel Gelişim",
     "order": 23,
     "question": "Yeni PMP sınav formatı nasıl olacaktır?",
-    "answer": "PMP sınav içeriği 2 Ocak 2021’den itibaren PMP Sınav İçeriği Özeti dokümanında belirtilen alanlara göre belirlenmektedir. Türkçe ve İngilizce doküman bağlantıları PMI tarafından sunulur.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "9 Temmuz 2026 itibarıyla PMP sınavı 180 soru ve 240 dakikadır. Sınav ağırlıkları People %33, Process %41 ve Business Environment %26 olarak güncellenmiştir. Güncel sınav içeriği ve örnek sorular için PMI'ın 2026 PMP sınav sayfasını inceleyebilirsiniz.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/new-exam"
   },
   {
     "id": "faq-056",
     "category": "Profesyonel Gelişim",
     "order": 24,
     "question": "Sertifikanın geçerlilik süresi var mı? Varsa süresini uzatmak için yapılması gerekenler nelerdir?",
-    "answer": "Sertifikanın geçerlilik süresi 3 yıldır. Uzatmak için 3 yıl içinde 60 PDU toplanmalı ve yenileme ücreti PMI Global’e yatırılmalıdır.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Yenileme koşulları sertifikaya göre değişir. PMP için üç yılda 60 PDU, CAPM için üç yılda 15 PDU gerekir. Gerekli PDU'lar tamamlandıktan sonra ilgili yenileme işlemi ve ücret ödeme adımları PMI hesabı üzerinden takip edilir.",
+    "source": "https://www.pmi.org/certifications/certification-resources/maintain"
   },
   {
     "id": "faq-057",
@@ -653,7 +653,7 @@ const faqData = [
     "category": "Mentorluk",
     "order": 11,
     "question": "Mentorluk programına kurumumuzu dahil etmek istiyoruz. Nasıl başvurabiliriz?",
-    "answer": "Talebin detayları açıklanarak ilgili mentorluk e-posta adresine yazılı başvuru yapılabilir.",
+    "answer": "Kurumunuzun mentorluk programına katılımı hakkında info@pmi.org.tr adresinden ilgili mentorluk ekibine yönlendirme isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -685,7 +685,7 @@ const faqData = [
     "category": "Mentorluk",
     "order": 15,
     "question": "Mentorluk programınıza sponsor olmak istiyoruz. Bu konuda nasıl ilerleyebiliriz?",
-    "answer": "Sponsorluk talebi ilgili iki e-posta adresine birlikte gönderilebilir; sponsorluk direktörlüğü konuyu resmileştirmek için dönüş yapar.",
+    "answer": "Mentorluk sponsorluğu için kurumunuzu ve talebinizi özetleyerek info@pmi.org.tr üzerinden ilgili sponsorluk ekibine yönlendirme isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -773,8 +773,8 @@ const faqData = [
     "category": "Sertifikasyon",
     "order": 10,
     "question": "PMI denetlenen adaydan ne beklemektedir?",
-    "answer": "Basılı belge kopyaları, posta yoluyla gönderim ve PMI incelemesinin beklenmesi gerekir. Başarılı denetim sonrası uygunluk kodu ve sınav planlama talimatları gönderilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Denetime seçildiğinizde PMI'ın bildiriminde belirtilen diploma, deneyim doğrulama ve eğitim belgelerini, bildirimin tarif ettiği güncel yöntemle iletin. Başvurunun denetimi tamamlanmadan sertifikasyon süreci ilerlemez. Gönderim yöntemi için doğrudan PMI hesabınızdaki talimatı esas alın.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-098",
@@ -845,16 +845,16 @@ const faqData = [
     "category": "Sertifikasyon",
     "order": 19,
     "question": "Yeni PMP sınav formatı nasıl olacaktır?",
-    "answer": "PMP sınav içeriği PMP Sınav İçeriği Özeti dokümanındaki alanlara göre belirlenir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "9 Temmuz 2026 itibarıyla PMP sınavı 180 soru ve 240 dakikadır. Sınav ağırlıkları People %33, Process %41 ve Business Environment %26 olarak güncellenmiştir. Güncel sınav içeriği ve örnek sorular için PMI'ın 2026 PMP sınav sayfasını inceleyebilirsiniz.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/new-exam"
   },
   {
     "id": "faq-107",
     "category": "Sertifikasyon",
     "order": 20,
     "question": "Sertifikanın geçerlilik süresi var mı? Varsa süresini uzatmak için yapılması gerekenler nelerdir?",
-    "answer": "Sertifika 3 yıl geçerlidir; yenilemek için 3 yıl içinde 60 PDU toplanmalı ve yenileme ücreti ödenmelidir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Yenileme koşulları sertifikaya göre değişir. PMP için üç yılda 60 PDU, CAPM için üç yılda 15 PDU gerekir. Gerekli PDU'lar tamamlandıktan sonra ilgili yenileme işlemi ve ücret ödeme adımları PMI hesabı üzerinden takip edilir.",
+    "source": "https://www.pmi.org/certifications/certification-resources/maintain"
   },
   {
     "id": "faq-108",
@@ -981,7 +981,7 @@ const faqData = [
     "category": "Sponsorluk",
     "order": 1,
     "question": "PMI Türkiye'ye sponsor olmak istiyorum. Sponsorluk şartlarınızı öğrenebilir miyim?",
-    "answer": "Çeşitli sponsorluk paketleri vardır. Şirketi tanıtan bir e-posta göndererek sponsorluk paketleri hakkında bilgi talep edilebilir.",
+    "answer": "Güncel sponsorluk seçenekleri için kurumunuzu ve talebinizi özetleyerek info@pmi.org.tr üzerinden ilgili ekibe yönlendirme isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -989,7 +989,7 @@ const faqData = [
     "category": "Sponsorluk",
     "order": 2,
     "question": "Mentorluk programınıza sponsor olmak istiyoruz. Bu konuda nasıl ilerleyebiliriz?",
-    "answer": "Sponsorluk talebi ilgili iki e-posta adresine birlikte gönderilebilir; sponsorluk direktörlüğü konuyu resmileştirmek üzere dönüş yapar.",
+    "answer": "Mentorluk sponsorluğu için kurumunuzu ve talebinizi özetleyerek info@pmi.org.tr üzerinden ilgili sponsorluk ekibine yönlendirme isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -1013,7 +1013,7 @@ const faqData = [
     "category": "Yayınlar",
     "order": 3,
     "question": "Proje Yönetim Dünyası dergisine reklam vermek istiyorum. Kiminle görüşmem gerekir?",
-    "answer": "Reklam fiyatları ve sponsorluk paketleri için ilgili e-posta adresine mesaj gönderilebilir.",
+    "answer": "Dergi reklamı ve sponsorluk seçenekleri hakkında bilgi almak için info@pmi.org.tr üzerinden ilgili ekibe yönlendirilmenizi isteyebilirsiniz.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
@@ -1021,7 +1021,7 @@ const faqData = [
     "category": "Yayınlar",
     "order": 4,
     "question": "Derginizin basılı haline nasıl abone olabilirim?",
-    "answer": "Abonelik isteği, kişisel bilgiler ve kurum/rol bilgisiyle ilgili e-posta adresine iletilebilir.",
+    "answer": "Basılı dergi aboneliğinin güncel durumunu ve başvuru koşullarını öğrenmek için info@pmi.org.tr üzerinden PMI Türkiye ekibine ulaşabilirsiniz. Kişisel bilgilerinizi chatbot'a yazmayın.",
     "source": "https://www.pmi.org.tr/sss/"
   },
   {
