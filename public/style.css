@@ -1,5 +1,5 @@
 /* ============================================================
-   PMI Türkiye — Website + PMal Asistan Chat Widget Styles
+   PMI Türkiye — Website + PMind Chat Widget Styles
    ============================================================ */
 
 :root {
@@ -910,3 +910,20 @@ button { font-family: inherit; }
   .stat-card     { min-width: 96px; padding: 18px 14px; }
 }
 
+
+/* Shared embedded PMind interface */
+html:has(body.pmind-frame),body.pmind-frame{height:100%;width:100%;overflow:hidden;background:#fff}
+.pmind-app{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
+.pmind-app .cw-head{background:linear-gradient(125deg,#48216e,#6936a0);gap:8px;padding:14px}
+.pmind-mark{font-size:19px;font-weight:850;letter-spacing:-1px;color:white;white-space:nowrap}.pmind-mark span{color:#ffbe79}
+.pmind-app .cw-title{font-size:17px;line-height:1.3}.pmind-sub{font-size:11px;color:#f0e6ff}
+.pmind-app .cw-hbtn{font-size:24px;min-width:36px;height:36px}.pmind-app .cw-hbtn[hidden]{display:none}
+.pmind-notice{background:#f6f1fc;color:#52377b;padding:8px 12px;font-size:11px;line-height:1.4;border-bottom:1px solid #e8def5}
+.pmind-app .cw-msgs{min-height:0;overscroll-behavior:contain;gap:12px;background:#f3f1f8}
+.pmind-app .msg-body{max-width:90%;min-width:0}.pmind-app .bbl{overflow-wrap:anywhere;font-size:14px}
+.pmind-app .bbl-usr{background:#5B2B8C}.pmind-source{font-size:11px;color:#5B2B8C;text-decoration:underline;margin:5px 5px 0}
+.pmind-app .fb-card{margin-left:0;padding:10px;font-size:12px}.pmind-app .fb-btns{justify-content:flex-start}
+.pmind-contact{font-size:13px;padding:10px 12px;background:white;border:1px solid #dfd6ef;border-radius:12px}.pmind-mail{display:inline-block;color:#5B2B8C;font-weight:700;text-decoration:underline;margin-top:4px}
+.pmind-app .cw-inp{min-width:0;font-size:16px}.pmind-footer{text-align:center;font-size:11px;padding:5px 8px;color:#6b7280;background:#fff;flex-shrink:0}.pmind-footer a{color:#5B2B8C;text-decoration:underline}
+.pmind-app button:focus-visible,.pmind-app a:focus-visible{outline:2px solid #E87722;outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.pmind-app *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
