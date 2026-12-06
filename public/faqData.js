@@ -1,7 +1,4 @@
-// PMI Türkiye SSS Chatbot Dataset
-// Kaynak: PMI_TR_SSS_Tam_Liste.xlsx
-// Otomatik oluşturulmuştur. Canlı MVP'de faqData.js dosyasının yerine kullanılabilir.
-
+// PMI Türkiye SSS — 6 Aralık 2026: seçili PMP/CAPM bilgileri resmi PMI kaynaklarına göre güncellendi.
 const faqData = [
   {
     "id": "faq-001",
@@ -72,24 +69,24 @@ const faqData = [
     "category": "Eğitim",
     "order": 1,
     "question": "PMP sınavı ön şartları için bilgi verebilir misiniz?",
-    "answer": "Dört yıllık üniversite mezuniyeti + son 8 yıl içinde 36 ay proje yönetimi deneyimi + 35 saat proje yönetimi eğitimi veya CAPM sertifikasyonu gerekir. Alternatif olarak lise/önlisans derecesi + son 8 yıl içinde 60 ay proje yönetimi deneyimi + 35 saat eğitim veya CAPM sertifikasyonu gerekir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP için son 10 yıl içindeki çakışmayan profesyonel proje yönetimi deneyimi; lise mezuniyetinde 5 yıl, önlisans veya mesleki diploma ile 4 yıl, lisans ve üzeri ile 3 yıl, uygun PMI GAC lisans/lisansüstü programı ile 2 yıldır. Ayrıca 35 saat uygun proje yönetimi eğitimi veya aktif CAPM sertifikası gerekir.\n1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-010",
     "category": "Eğitim",
     "order": 2,
     "question": "PMP eğitimi almak ve PMP sınavına girmek istiyorum. Eğitim ve sınav ön şartları hakkında bilgi verebilir misiniz?",
-    "answer": "PMP için dört yıllık mezuniyet ve 36 ay deneyim veya lise/önlisans ve 60 ay deneyim ile 35 saat proje yönetimi eğitimi/CAPM gerekir. Şirket içi veya üniversite dersleri eğitim ön şartı olarak girilebilir; eğitimin ATP’den alınması zorunlu değildir. PMI Türkiye eğitim vermediğini belirtir ve PMI’a kayıtlı eğitim sağlayıcılarına yönlendirir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP için son 10 yıl içindeki çakışmayan profesyonel proje yönetimi deneyimi; lise mezuniyetinde 5 yıl, önlisans veya mesleki diploma ile 4 yıl, lisans ve üzeri ile 3 yıl, uygun PMI GAC lisans/lisansüstü programı ile 2 yıldır. Ayrıca 35 saat uygun proje yönetimi eğitimi veya aktif CAPM sertifikası gerekir.\n1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-011",
     "category": "Eğitim",
     "order": 3,
     "question": "CAPM eğitimleri hakkında bilgi verebilir misiniz?",
-    "answer": "CAPM sınavına yönelik ücretsiz Sertifikalı Genç Proje Yönetici Adayı Yetiştirme Programı belirli öğrenci/yeni mezun gruplarına verilir. CAPM için 1500 saat proje yönetimi deneyimi veya 23 saat eğitim gerekir. Eğitim sonunda düzenli katılım sağlayanlara katılım sertifikası verilir; CAPM sınavı 150 soru ve 3 saattir, sertifika 5 yıl geçerlidir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "CAPM için en az 18 yaş, lise veya eşdeğer diploma ve sınav öncesi 23 saat proje yönetimi eğitimi gerekir; deneyim şartı yoktur. Sertifikayı sürdürmek için üç yılda 15 PDU gereklidir. PMI Türkiye eğitim programlarının güncel başvuru koşulları için info@pmi.org.tr adresine danışabilirsiniz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
   },
   {
     "id": "faq-012",
@@ -264,8 +261,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 1,
     "question": "PMP eğitimi almak ve PMP sınavına girmek istiyorum. Eğitim ve sınav ön şartları hakkında bilgi verebilir misiniz?",
-    "answer": "PMP için mezuniyet/deneyim/eğitim şartları bulunur. Eğitim ön şartı şirket içi eğitimlerden veya üniversite derslerinden karşılanabilir. PMP eğitiminin ATP’den alınması zorunlu değildir; denetim durumunda eğitim içeriği talep edilebilir. PMI Türkiye eğitim vermediğini, kayıtlı eğitim sağlayıcılarına yönlendirdiğini belirtir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP için son 10 yıl içindeki çakışmayan profesyonel proje yönetimi deneyimi; lise mezuniyetinde 5 yıl, önlisans veya mesleki diploma ile 4 yıl, lisans ve üzeri ile 3 yıl, uygun PMI GAC lisans/lisansüstü programı ile 2 yıldır. Ayrıca 35 saat uygun proje yönetimi eğitimi veya aktif CAPM sertifikası gerekir.\n1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-034",
@@ -288,8 +285,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 4,
     "question": "PMP sınavında Türkçe dil desteği bulunuyor mu?",
-    "answer": "Evet. PMP sınavı İngilizce yapılır; ancak Türkçe dil desteği bulunur. Aynı ekranda üstte İngilizce, altta Türkçe soru yer alır.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP sınavı Türkçe dahil çeşitli dillerde sunulur. Başvurunuz sırasında güncel dil seçeneklerini ve sınav koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-037",
@@ -304,8 +301,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 6,
     "question": "8. Üniversite'de Proje Yönetimi ile ilgili aldığım dersi PMP sınavı ön şartı olan 35 saatlik eğitim için kullanabilir miyim?",
-    "answer": "Evet. Üniversitede alınan proje yönetimi dersi ön şart olarak girilebilir; belge istenirse transcript ile belgelenebilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Üniversitede alınan dersin uygunluğu eğitim içeriği, saatleri ve sağlayıcı şartlarına bağlıdır. 1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-039",
@@ -456,8 +453,8 @@ const faqData = [
     "category": "Profesyonel Gelişim",
     "order": 25,
     "question": "CAPM eğitimleri hakkında bilgi verebilir misiniz?",
-    "answer": "CAPM sınavına yönelik ücretsiz eğitim programı belirli öğrenci/yeni mezunlara sağlanır. CAPM sınavı için 1500 saat deneyim veya 23 saat eğitim gerekir. Eğitim sonunda sertifika verilir; CAPM sınavı 150 soru ve 3 saattir, sertifika 5 yıl geçerlidir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "CAPM için en az 18 yaş, lise veya eşdeğer diploma ve sınav öncesi 23 saat proje yönetimi eğitimi gerekir; deneyim şartı yoktur. Sertifikayı sürdürmek için üç yılda 15 PDU gereklidir. PMI Türkiye eğitim programlarının güncel başvuru koşulları için info@pmi.org.tr adresine danışabilirsiniz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
   },
   {
     "id": "faq-058",
@@ -704,8 +701,8 @@ const faqData = [
     "category": "Sertifikasyon",
     "order": 1,
     "question": "Eğitim ve sınav ön şartları hakkında bilgi verebilir misiniz?",
-    "answer": "PMP için dört yıllık mezuniyet + 36 ay proje yönetimi deneyimi + 35 saat eğitim/CAPM veya lise/önlisans + 60 ay deneyim + 35 saat eğitim/CAPM gerekir. Şirket içi eğitimler ve üniversite dersleri eğitim ön şartı olarak kullanılabilir; ATP zorunlu değildir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP için son 10 yıl içindeki çakışmayan profesyonel proje yönetimi deneyimi; lise mezuniyetinde 5 yıl, önlisans veya mesleki diploma ile 4 yıl, lisans ve üzeri ile 3 yıl, uygun PMI GAC lisans/lisansüstü programı ile 2 yıldır. Ayrıca 35 saat uygun proje yönetimi eğitimi veya aktif CAPM sertifikası gerekir.\n1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-089",
@@ -728,24 +725,24 @@ const faqData = [
     "category": "Sertifikasyon",
     "order": 4,
     "question": "PMP sınavında Türkçe dil desteği bulunuyor mu?",
-    "answer": "Evet. Sınav İngilizcedir; ancak Türkçe dil desteği sunulur ve aynı ekranda İngilizce/Türkçe soru gösterilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "PMP sınavı Türkçe dahil çeşitli dillerde sunulur. Başvurunuz sırasında güncel dil seçeneklerini ve sınav koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-092",
     "category": "Sertifikasyon",
     "order": 5,
     "question": "PMP sertifikasyon koşulu için gereken eğitimi hangi kurumlardan alabilirim?",
-    "answer": "ATP’ler, PMI şubeleri, şirket sponsorlu programlar, eğitim şirketleri/danışmanlar, değerlendirme içeren uzaktan eğitim şirketleri ve üniversite programları kabul edilebilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-093",
     "category": "Sertifikasyon",
     "order": 6,
     "question": "8. Üniversite'de Proje Yönetimi ile ilgili aldığım dersi PMP sınavı ön şartı olan 35 saatlik eğitim için kullanabilir miyim?",
-    "answer": "Evet. Ders ön şart olarak girilebilir; istenirse transcript ile belgelenebilir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "Üniversitede alınan dersin uygunluğu eğitim içeriği, saatleri ve sağlayıcı şartlarına bağlıdır. 1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   },
   {
     "id": "faq-094",
@@ -864,8 +861,8 @@ const faqData = [
     "category": "Sertifikasyon",
     "order": 21,
     "question": "CAPM eğitimleri hakkında bilgi verebilir misiniz?",
-    "answer": "CAPM sınavına yönelik ücretsiz eğitim programı belirli öğrenci/yeni mezunlara sunulur. CAPM için 1500 saat deneyim veya 23 saat eğitim gerekir; sınav 150 soru ve 3 saattir, sertifika 5 yıl geçerlidir.",
-    "source": "https://www.pmi.org.tr/sss/"
+    "answer": "CAPM için en az 18 yaş, lise veya eşdeğer diploma ve sınav öncesi 23 saat proje yönetimi eğitimi gerekir; deneyim şartı yoktur. Sertifikayı sürdürmek için üç yılda 15 PDU gereklidir. PMI Türkiye eğitim programlarının güncel başvuru koşulları için info@pmi.org.tr adresine danışabilirsiniz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
   },
   {
     "id": "faq-109",
@@ -1034,11 +1031,22 @@ const faqData = [
     "question": "PMBOK7 kitabı satışınız var mıdır? Nasıl temin edebilirim?",
     "answer": "PMBOK7’nin Türkçe sürümü PMI-TR bünyesinde Türkçeleştirilmiş ve Optimist Kitabevi üzerinden satılmaktadır. İngilizce sürümünün satışı PMI-TR tarafından yapılmamaktadır.",
     "source": "https://www.pmi.org.tr/sss/"
+  },
+  {
+    "id": "faq-130",
+    "category": "Sertifikasyon",
+    "order": 36,
+    "question": "Udemy ve kendi hızımda PMP eğitimi geçerli mi?",
+    "answer": "1 Aralık 2026 itibarıyla canlı PMP eğitimleri (yüz yüze veya çevrimiçi) PMI ATP, Çin REP veya uygun akredite yükseköğretim programından alınmalıdır. Kendi hızında tamamlanan, uygun içerik ve değerlendirme içeren eğitimlerde aynı sağlayıcı kısıtı yoktur. Aktif CAPM sertifikası eğitim şartını karşılar. Bu değişiklikten önce tamamlanan eğitimler için geçiş koşullarını resmî PMI sayfasından kontrol edin.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
+  },
+  {
+    "id": "faq-131",
+    "category": "Sertifikasyon",
+    "order": 37,
+    "question": "2026 PMP sınavı kaç soru ve kaç dakika?",
+    "answer": "Temmuz 2026'da güncellenen PMP sınavı 180 soru ve 240 dakikadır. Güncel sınav koşulları için resmî PMI sayfasını inceleyebilirsiniz.",
+    "source": "https://www.pmi.org/certifications/project-management-pmp/"
   }
 ];
-
-// Browser global erişimi için
-if (typeof window !== "undefined") {
-  window.faqData = faqData;
-}
-
+if(typeof window !== 'undefined') window.faqData=faqData;
