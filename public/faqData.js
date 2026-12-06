@@ -1,4 +1,4 @@
-// PMI Türkiye SSS — 6 Aralık 2026: seçili bilgiler resmî PMI kaynaklarıyla karşılaştırıldı. Diğer kayıtlar PMI Türkiye SSS içeriğinden türetilmiştir; kurum içi içerik onayı beklenmektedir.
+// PMI Türkiye SSS ve ek resmî PMI kaynakları — 6 Aralık 2026. Kurumsal içerik onayı beklenmektedir.
 const faqData = [
   {
     "id": "faq-001",
@@ -1055,6 +1055,62 @@ const faqData = [
     "question": "PMI üyelik ücreti ne kadar?",
     "answer": "Global PMI üyeliği ve PMI Türkiye Chapter üyeliği ücretleri değişebilir. Güncel tutarları ve varsa vergileri PMI üyelik başvuru ekranından kontrol edin. Türkiye Chapter üyeliği konusunda info@pmi.org.tr üzerinden de bilgi alabilirsiniz.",
     "source": "https://www.pmi.org/membership"
+  },
+  {
+    "id": "faq-133",
+    "category": "Sertifikasyon",
+    "order": 133,
+    "question": "CAPM sınavı kaç soru ve kaç dakika?",
+    "answer": "CAPM sınavı 150 soru içerir ve sınav süresi 180 dakikadır. Güncel ayrıntıları PMI CAPM sayfasından kontrol edebilirsiniz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "id": "faq-134",
+    "category": "Sertifikasyon",
+    "order": 134,
+    "question": "CAPM sınavında Türkçe dil desteği var mı?",
+    "answer": "PMI'ın güncel CAPM sayfasında Türkçe sınav dili seçenekleri arasında listelenmiyor. Sınav planlama ekranında mevcut dil seçeneklerini kontrol edin.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "id": "faq-135",
+    "category": "Sertifikasyon",
+    "order": 135,
+    "question": "CAPM sınavına nereden başvurabilirim?",
+    "answer": "PMI hesabınızla CAPM sertifikasyon sayfasından başvurunuzu başlatabilirsiniz. Eğitim ve öğrenim bilgilerinizi girmeniz gerekir.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "id": "faq-136",
+    "category": "Sertifikasyon",
+    "order": 136,
+    "question": "CAPM sınavına online girebilir miyim?",
+    "answer": "CAPM sınavı uygun Pearson VUE sınav merkezlerinde veya online olarak alınabilir. Başvurunuz kabul edildikten ve sınav ücretini ödedikten sonra mevcut seçenekleri kontrol edebilirsiniz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "id": "faq-137",
+    "category": "Sertifikasyon",
+    "order": 137,
+    "question": "CAPM sınav ücreti ne kadar?",
+    "answer": "Güncel CAPM sınav ücreti ve varsa üye avantajları için PMI sertifikasyon sayfasından başvuru ve ödeme ekranını kontrol edin. Sabit bir tutar paylaşmıyoruz.",
+    "source": "https://www.pmi.org/certifications/certified-associate-capm"
+  },
+  {
+    "id": "faq-138",
+    "category": "Üyelik",
+    "order": 138,
+    "question": "PMI üyesi olursam PMP sınavında indirim alır mıyım?",
+    "answer": "PMI üyeliği sertifikasyon ücretlerinde üyelere özel fiyat avantajı sağlar. PMP için geçerli tutarı PMI hesabınızla başvuru ve ödeme ekranından kontrol edebilirsiniz.",
+    "source": "https://www.pmi.org/membership"
+  },
+  {
+    "id": "faq-139",
+    "category": "Profesyonel Gelişim",
+    "order": 139,
+    "question": "PMI Türkiye etkinlik takvimine nereden ulaşabilirim?",
+    "answer": "Güncel etkinlik ve kayıt bilgilerini PMI Türkiye'nin resmî iletişim ve etkinlik kanallarından takip edebilirsiniz.",
+    "source": "https://www.pmi.org.tr/iletisim/"
   }
 ];
 if(typeof window !== 'undefined') window.faqData=faqData;
