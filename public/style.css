@@ -927,3 +927,22 @@ html:has(body.pmind-frame),body.pmind-frame{height:100%;width:100%;overflow:hidd
 .pmind-app .cw-inp{min-width:0;font-size:16px}.pmind-footer{text-align:center;font-size:11px;padding:5px 8px;color:#6b7280;background:#fff;flex-shrink:0}.pmind-footer a{color:#5B2B8C;text-decoration:underline}
 .pmind-app button:focus-visible,.pmind-app a:focus-visible{outline:2px solid #E87722;outline-offset:2px}
 @media(prefers-reduced-motion:reduce){.pmind-app *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* PMind visual polish — 2026-12-07b */
+.pmind-app .cw-head{padding:12px 14px;background:linear-gradient(130deg,#402064 0%,#5b2b8c 62%,#7443a3 100%);border-bottom:2px solid #ed9b54}
+.pmind-mark{display:grid;place-items:center;width:43px;height:43px;border-radius:13px;background:#ffffff15;border:1px solid #ffffff30;flex-shrink:0}
+.pmind-app .cw-title{font-size:20px;letter-spacing:-.6px;font-weight:800}.pmind-app .cw-title span{color:#ffc181}
+.pmind-sub{font-size:11px;font-weight:500;letter-spacing:.02em}
+.pmind-notice{font-size:10.5px;padding:7px 12px;color:#65517e;background:#f9f6fc}
+.pmind-app .cw-msgs{padding:14px 12px;gap:12px;background:linear-gradient(160deg,#f5f2fa,#f6f7fa)}
+.pmind-app .msg{gap:7px;flex-shrink:0}.pmind-mini{display:grid;place-items:center;width:26px;height:26px;flex-shrink:0;align-self:flex-start;margin-top:3px;border-radius:9px;background:#5b2b8c;color:white}.pmind-mini svg{width:21px;height:21px}
+.pmind-app .msg-bot .msg-body{max-width:calc(100% - 34px)}.pmind-app .bbl{font-size:13.5px;line-height:1.55;padding:11px 13px;border:1px solid #ece6f4;border-radius:14px}.pmind-app .bbl-usr{border-color:transparent;border-bottom-right-radius:4px}.pmind-app .bbl-bot{border-top-left-radius:5px}
+.pmind-home{padding:2px 0 3px;flex-shrink:0}.pmind-section-title{font-size:11px;font-weight:750;text-transform:uppercase;letter-spacing:.08em;color:#6b5688;margin-bottom:8px}
+.pmind-category-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pmind-category{display:flex;flex-direction:column;align-items:flex-start;gap:3px;background:#fff;border:1px solid #e7dfef;border-radius:13px;min-width:0;padding:10px;text-align:left;cursor:pointer;transition:border-color .15s,background .15s,transform .15s;color:#43226b;box-shadow:0 2px 5px #42216a08}.pmind-category:hover{background:#fcf8ff;border-color:#a98bc6;transform:translateY(-1px)}.pmind-category strong{font-size:12.5px;line-height:1.3}.pmind-category small{font-size:10.5px;line-height:1.3;color:#746782}.pmind-category-icon{width:24px;height:24px;display:grid;place-items:center;border-radius:8px;background:#f0e8fa;color:#613397;font-size:17px;font-weight:700}.pmind-home-note{font-size:11px;color:#746782;margin-top:10px;line-height:1.4}
+.pmind-app .suggestions{padding-left:33px;flex-shrink:0}.pmind-app .sug-btn{border-color:#e2d8ed;line-height:1.4}.pmind-app .sug-btn:disabled{opacity:.6;cursor:default}
+.pmind-app .pmind-source{display:inline-flex;align-items:center;margin:6px 0 0;padding:5px 8px;background:#eee7f8;border:1px solid #e3d9f1;border-radius:7px;text-decoration:none;font-weight:650}
+.pmind-app .fb-card,.pmind-contact{margin-left:33px;flex-shrink:0;border-radius:13px;box-shadow:none}.pmind-app .fb-thanks{font-size:10px}.pmind-contact .sug-btn{margin-top:8px}.pmind-contact p{margin:4px 0}
+.pmind-typing{display:flex;align-items:center;gap:4px;padding:7px 12px;background:white;border-radius:12px;width:fit-content;flex-shrink:0;color:#6b5688}.pmind-typing-label{font-size:11px;margin-right:5px}.pmind-typing i{width:5px;height:5px;background:#996ec7;border-radius:50%;animation:pmind-dot 1s infinite ease-in-out}.pmind-typing i:nth-of-type(2){animation-delay:.14s}.pmind-typing i:nth-of-type(3){animation-delay:.28s}@keyframes pmind-dot{0%,60%,100%{opacity:.45;transform:translateY(0)}30%{opacity:1;transform:translateY(-3px)}}
+.pmind-app .cw-foot{padding:10px 12px;gap:8px}.pmind-app .cw-inp{padding:10px 12px;border-radius:13px;background:#faf9fc}.pmind-app .cw-send{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,#7140a1,#4d2678)}.pmind-app .cw-send:disabled{opacity:.55;cursor:wait}.pmind-footer{padding:4px 8px 8px;font-size:10px}
+@media(max-width:340px){.pmind-category{padding:8px}.pmind-app .cw-head{padding:9px}.pmind-app .cw-msgs{padding:10px}.pmind-category small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.pmind-app *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
