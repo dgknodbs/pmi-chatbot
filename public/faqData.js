@@ -1111,6 +1111,86 @@ const faqData = [
     "question": "PMI Türkiye etkinlik takvimine nereden ulaşabilirim?",
     "answer": "Güncel etkinlik ve kayıt bilgilerini PMI Türkiye'nin resmî iletişim ve etkinlik kanallarından takip edebilirsiniz.",
     "source": "https://www.pmi.org.tr/iletisim/"
+  },
+  {
+    "id": "faq-140",
+    "category": "GYK ve 4R",
+    "order": 140,
+    "question": "GYK nedir?",
+    "answer": "GYK (Genişletilmiş Yönetim Kurulu), PMI Türkiye bünyesinde yönetim kurulu, direktörler ve ihtiyaca göre davet edilen ekip liderleri ile asistan direktörlerin bir araya gelerek yıllık planları, yol haritasını, projeleri ve yeni dönem hedeflerini değerlendirdiği stratejik toplantı ve istişare yapısıdır. Aynı zamanda PMI Global'in gönüllü yönetimi yaklaşımı olan 4R modelinin sahadaki somut uygulama alanlarından biridir.",
+    "source": ""
+  },
+  {
+    "id": "faq-141",
+    "category": "GYK ve 4R",
+    "order": 141,
+    "question": "GYK toplantılarına kimler katılır?",
+    "answer": "GYK toplantılarına PMI Türkiye yönetim kurulu üyeleri ve direktörler katılır. İhtiyaca göre ekip liderleri ve asistan direktörler de davet edilir.",
+    "source": ""
+  },
+  {
+    "id": "faq-142",
+    "category": "GYK ve 4R",
+    "order": 142,
+    "question": "GYK'nın amacı nedir?",
+    "answer": "GYK'nın dört temel işlevi vardır: yıllık planlama ve yol haritasının belirlenmesi; yönetim ve ekipler arasındaki koordinasyonun güçlendirilmesi; zirveler, eğitimler, topluluk projeleri ve sosyal etki iş birliklerinin şekillendirilmesi; PMI Global 4R modelinin gönüllülük ekosisteminde uygulanması.",
+    "source": ""
+  },
+  {
+    "id": "faq-143",
+    "category": "GYK ve 4R",
+    "order": 143,
+    "question": "PMI Global'in 4R modeli nedir?",
+    "answer": "4R, PMI Global'in gönüllü yönetimi yaklaşımıdır. Dört bileşeni Recruitment (Kazanım), Retention (Elde Tutma), Recognition (Takdir) ve Relationships (İlişkiler) olarak adlandırılır. Bu yaklaşım yeni gönüllülerin katılımını, mevcut gönüllülerin aidiyetini, katkılarının görünür kılınmasını ve ekipler arası ilişkilerin güçlenmesini destekler.",
+    "source": ""
+  },
+  {
+    "id": "faq-144",
+    "category": "GYK ve 4R",
+    "order": 144,
+    "question": "GYK ile 4R modeli arasındaki ilişki nedir?",
+    "answer": "GYK, PMI Global 4R modelinin PMI Türkiye'deki somut uygulama alanlarından biridir. Yeni görev ve projeler gönüllü kazanımına (Recruitment), gönüllülerin karar alma süreçlerine dahil edilmesi elde tutmaya (Retention), katkıların görünür kılınması takdire (Recognition), yüz yüze etkileşim ise ilişkilerin güçlenmesine (Relationships) katkı sağlar.",
+    "source": ""
+  },
+  {
+    "id": "faq-145",
+    "category": "GYK ve 4R",
+    "order": 145,
+    "question": "4R modelinde Recruitment ne anlama gelir?",
+    "answer": "Recruitment (Kazanım), gönüllülük ekosistemine yeni gönüllülerin katılmasını destekleyen bileşendir. GYK kapsamında yeni dönemde açılacak görev ve projeler, yeni gönüllülerin aramıza katılması için fırsat oluşturur.",
+    "source": ""
+  },
+  {
+    "id": "faq-146",
+    "category": "GYK ve 4R",
+    "order": 146,
+    "question": "4R modelinde Retention ne anlama gelir?",
+    "answer": "Retention (Elde Tutma), gönüllülerin aidiyetini ve devamlılığını destekleyen bileşendir. GYK, gönüllü liderleri ve ekipleri karar alma süreçlerine dahil ederek aidiyet ve kalıcılık yaratır.",
+    "source": ""
+  },
+  {
+    "id": "faq-147",
+    "category": "GYK ve 4R",
+    "order": 147,
+    "question": "4R modelinde Recognition ne anlama gelir?",
+    "answer": "Recognition (Takdir), gönüllülerin katkılarının görünür kılınması ve takdir edilmesidir. GYK, dönem boyunca emek veren ekip ve liderlerin katkılarının görünür kılınmasına ve kendilerine teşekkür edilmesine zemin hazırlar.",
+    "source": ""
+  },
+  {
+    "id": "faq-148",
+    "category": "GYK ve 4R",
+    "order": 148,
+    "question": "4R modelinde Relationships ne anlama gelir?",
+    "answer": "Relationships (İlişkiler), gönüllüler ve ekipler arasındaki güven ve bağların güçlendirilmesini ifade eder. GYK'daki yüz yüze etkileşim, ekipler arası güveni ve samimi ilişkileri pekiştirir.",
+    "source": ""
+  },
+  {
+    "id": "faq-149",
+    "category": "GYK ve 4R",
+    "order": 149,
+    "question": "GYK, PMI Türkiye'nin gönüllülük ekosistemine nasıl katkı sağlar?",
+    "answer": "GYK; yeni görev ve projelerle gönüllü kazanımını destekler, gönüllü liderleri ve ekipleri karar alma süreçlerine dahil ederek aidiyeti güçlendirir, emek verenlerin katkılarını görünür kılar ve yüz yüze etkileşimle ekipler arasındaki güveni pekiştirir. Böylece 4R modelinin dört bileşenini aynı yapı altında hayata geçirir.",
+    "source": ""
   }
 ];
 if(typeof window !== 'undefined') window.faqData=faqData;
