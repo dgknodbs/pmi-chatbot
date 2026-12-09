@@ -11,14 +11,28 @@ export async function onRequest({request,env}){
  if(!p||typeof p!=="object"||Array.isArray(p)||typeof p.token!=="string"||p.token.length<1||p.token.length>2048)return reply(false,400,"verification_required");
  const token=p.token;delete p.token;
  if(!validFeedback(p))return reply(false,400);
+ const host=new URL(request.url).hostname;
+ if(host!=="pmi-chatbot.pages.dev"&&!host.endsWith(".pmi-chatbot.pages.dev"))return reply(false,403,"hostname");
+ let verifyStage="verification_fetch";
  try{
-  const host=new URL(request.url).hostname;
-  if(host!=="pmi-chatbot.pages.dev"&&!host.endsWith(".pmi-chatbot.pages.dev"))return reply(false,403,"hostname");
-  const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({secret:env.TURNSTILE_SECRET,response:token}),redirect:"error"});
-  if(!verify.ok)return reply(false,503,"verification_unavailable");
+  const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{
+   method:"POST",
+   headers:{"Content-Type":"application/x-www-form-urlencoded","Accept":"application/json"},
+   body:new URLSearchParams({secret:env.TURNSTILE_SECRET.trim(),response:token}).toString(),
+   redirect:"manual"
+  });
+  if(!verify.ok)return reply(false,503,"verification_http_"+verify.status);
+  verifyStage="verification_json";
   const result=await verify.json();
-  if(result.success!==true||result.hostname!==host||result.action!=="feedback"||result.cdata!==p.eventId)return reply(false,403,"verification_failed");
- }catch{return reply(false,503,"verification_unavailable");}
+  if(result.success!==true){
+   const known=["missing-input-secret","invalid-input-secret","missing-input-response","invalid-input-response","bad-request","timeout-or-duplicate","internal-error"];
+   const reason=Array.isArray(result["error-codes"])?result["error-codes"].find(code=>known.includes(code)):null;
+   return reply(false,reason==="internal-error"?503:403,"verification_"+(reason||"rejected"));
+  }
+  if(result.hostname!==host)return reply(false,403,"verification_hostname");
+  if(result.action!=="feedback")return reply(false,403,"verification_action");
+  if(result.cdata!==p.eventId)return reply(false,403,"verification_event");
+ }catch{return reply(false,503,verifyStage);}
  let stage="upstream_post";
  try{
   const target=new URL(env.FEEDBACK_URL);
