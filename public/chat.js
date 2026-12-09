@@ -263,9 +263,9 @@ function feedback(question,faqId){
    const token=await verifyFeedback(check,eventId);
    if(!box.isConnected)return;
    locked=true;status.textContent="Değerlendirmeniz gönderiliyor…";
-   const response=await fetch("/api/feedback",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"omit",cache:"no-store",body:JSON.stringify({eventId,faqId,helpful,rating:score,token})});
+   const response=await fetch("/api/feedback",{method:"POST",headers:{"Content-Type":"application/json"},credentials:location.hostname==="pmi-chatbot.pages.dev"?"omit":"same-origin",cache:"no-store",body:JSON.stringify({eventId,faqId,helpful,rating:score,token})});
    const result=await response.json();
-   if(!response.ok||result.ok!==true)throw Error("Feedback unavailable");
+   if(!response.ok||result.ok!==true){console.warn("PMind feedback:",response.status,typeof result.code==="string"?result.code:"not_confirmed");throw Error("Feedback unavailable");}
    if(!box.isConnected)return;done=true;status.textContent="Değerlendirmeniz kaydedildi. Teşekkür ederiz!";if(helpful===false)contact(question);
   }catch(e){if(box.isConnected)status.textContent=locked?"Değerlendirmenin kaydedildiği doğrulanamadı. Aynı değerlendirmeyi tekrar gönderebilirsiniz.":"Güvenlik doğrulaması tamamlanamadı. Tekrar deneyebilirsiniz.";}
   finally{busy=false;refresh();scroll();}
