@@ -952,3 +952,6 @@ html:has(body.pmind-frame),body.pmind-frame{height:100%;width:100%;overflow:hidd
 
 /* REV-06 feedback submission */
 .pmind-app .fb-card{text-align:center}.pmind-app .fb-btns .sug-btn[aria-pressed="true"]{background:#eee5f8;border-color:#7140a1;color:#49246e}.pmind-app .star[aria-pressed="true"]{outline:1px solid #7140a1;outline-offset:2px;border-radius:4px}.pmind-app .star:not(:disabled){cursor:pointer}.pmind-app .pmind-feedback-submit{margin:0 auto 7px;display:block;background:#592b89;color:white;border-color:#592b89}.pmind-app .fb-thanks{margin:6px 0}.pmind-app .fb-card>.sug-btn:last-child{margin:4px auto 0;display:block;font-size:11px}
+
+/* REV-06 Turnstile and selected stars */
+.pmind-app .star.star-filled{color:#b97808}.pmind-app .star.star-filled:disabled{opacity:1}.pmind-app .pmind-turnstile{width:100%;max-width:100%;overflow:hidden;margin:0 auto 6px}.pmind-app .pmind-turnstile:empty{display:none}
