@@ -4,7 +4,7 @@
 if(window.__pmiAiWidgetLoaded)return;window.__pmiAiWidgetLoaded=true;
 const script=document.currentScript;
 if(!script||!script.src)return;
-const chatURL=new URL("chat.html?v=20261208gyk1",script.src);
+const chatURL=new URL("chat.html?v=20261209rev05",script.src);
 function init(){
  if(document.getElementById("pmind-widget"))return;
  const host=document.createElement("div");host.id="pmind-widget";
@@ -26,9 +26,9 @@ function init(){
  `;
  const launch=document.createElement("button");launch.className="launch";launch.type="button";launch.setAttribute("aria-label","PMind sohbetini aç");launch.setAttribute("aria-expanded","false");launch.innerHTML='<svg viewBox="0 0 40 40" width="34" height="34" fill="none" aria-hidden="true" focusable="false"><path d="M6 16a9 9 0 0 1 9-9h10a9 9 0 0 1 9 9v6a9 9 0 0 1-9 9h-8l-7 4v-6a9 9 0 0 1-4-7z" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 20h5l3-6 4 12 3-6h2" stroke="#FFC181" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="brand">PM<span>ind</span></span><span class="hint">Nasıl yardımcı olabilirim?</span>';
  const panel=document.createElement("section");panel.className="panel";panel.hidden=true;panel.setAttribute("role","dialog");panel.setAttribute("aria-label","PMind sohbeti");
- const frame=document.createElement("iframe");frame.title="PMind | PMI Türkiye";panel.append(frame);root.append(style,launch,panel);
+ const frame=document.createElement("iframe");frame.title="PMind | PMI Türkiye";frame.referrerPolicy="no-referrer";panel.append(frame);root.append(style,launch,panel);
  function open(){if(!frame.getAttribute("src"))frame.src=chatURL.href;panel.hidden=false;launch.hidden=true;launch.setAttribute("aria-expanded","true");frame.focus();}
- function close(){panel.hidden=true;launch.hidden=false;launch.setAttribute("aria-expanded","false");launch.focus();}
+ function close(){frame.removeAttribute("src");panel.hidden=true;launch.hidden=false;launch.setAttribute("aria-expanded","false");launch.focus();}
  launch.addEventListener("click",open);
  window.addEventListener("message",e=>{if(e.origin===chatURL.origin&&e.source===frame.contentWindow&&e.data&&e.data.type==="pmind:close")close()});
  document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!panel.hidden)close()});
