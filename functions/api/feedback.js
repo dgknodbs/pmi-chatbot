@@ -6,9 +6,19 @@ function reply(ok,status=200,code){return new Response(JSON.stringify(code?{ok,c
 export async function onRequest({request,env}){
  if(request.method!=="POST")return reply(false,405);
  if(request.headers.get("Origin")!==new URL(request.url).origin||!/^application\/json(?:;|$)/i.test(request.headers.get("Content-Type")||""))return reply(false,403);
- if(!env.FEEDBACK_URL||!env.FEEDBACK_SECRET||env.FEEDBACK_SECRET.length<32)return reply(false,503,"configuration");
- let p;try{const reader=request.body?.getReader();if(!reader)return reply(false,400);let len=0,raw="";const decoder=new TextDecoder();while(true){const {value,done}=await reader.read();if(done)break;len+=value.length;if(len>512){await reader.cancel();return reply(false,413);}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();p=JSON.parse(raw);}catch{return reply(false,400);}
+ if(!env.FEEDBACK_URL||!env.FEEDBACK_SECRET||env.FEEDBACK_SECRET.length<32||!env.TURNSTILE_SECRET)return reply(false,503,"configuration");
+ let p;try{const reader=request.body?.getReader();if(!reader)return reply(false,400);let len=0,raw="";const decoder=new TextDecoder();while(true){const {value,done}=await reader.read();if(done)break;len+=value.length;if(len>4096){await reader.cancel();return reply(false,413);}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();p=JSON.parse(raw);}catch{return reply(false,400);}
+ if(!p||typeof p!=="object"||Array.isArray(p)||typeof p.token!=="string"||p.token.length<1||p.token.length>2048)return reply(false,400,"verification_required");
+ const token=p.token;delete p.token;
  if(!validFeedback(p))return reply(false,400);
+ try{
+  const host=new URL(request.url).hostname;
+  if(host!=="pmi-chatbot.pages.dev"&&!host.endsWith(".pmi-chatbot.pages.dev"))return reply(false,403,"hostname");
+  const verify=await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({secret:env.TURNSTILE_SECRET,response:token}),redirect:"error"});
+  if(!verify.ok)return reply(false,503,"verification_unavailable");
+  const result=await verify.json();
+  if(result.success!==true||result.hostname!==host||result.action!=="feedback"||result.cdata!==p.eventId)return reply(false,403,"verification_failed");
+ }catch{return reply(false,503,"verification_unavailable");}
  let stage="upstream_post";
  try{
   const target=new URL(env.FEEDBACK_URL);
