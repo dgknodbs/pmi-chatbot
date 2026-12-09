@@ -4,7 +4,7 @@
 if(window.__pmiAiWidgetLoaded)return;window.__pmiAiWidgetLoaded=true;
 const script=document.currentScript;
 if(!script||!script.src)return;
-const chatURL=new URL("chat.html?v=20261209rev05",script.src);
+const chatURL=new URL("chat.html?v=20261209rev05b",script.src);
 function init(){
  if(document.getElementById("pmind-widget"))return;
  const host=document.createElement("div");host.id="pmind-widget";
