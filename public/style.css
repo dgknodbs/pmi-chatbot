@@ -922,7 +922,7 @@ html:has(body.pmind-frame),body.pmind-frame{height:100%;width:100%;overflow:hidd
 .pmind-app .cw-msgs{min-height:0;overscroll-behavior:contain;gap:12px;background:#f3f1f8}
 .pmind-app .msg-body{max-width:90%;min-width:0}.pmind-app .bbl{overflow-wrap:anywhere;font-size:14px}
 .pmind-app .bbl-usr{background:#5B2B8C}.pmind-source{font-size:11px;color:#5B2B8C;text-decoration:underline;margin:5px 5px 0}
-.pmind-app .fb-card{margin-left:0;padding:10px;font-size:12px}.pmind-app .fb-btns{justify-content:flex-start}
+.pmind-app .fb-card{margin-left:0;padding:10px;font-size:12px}.pmind-app .fb-btns{justify-content:center;align-items:center;flex-wrap:wrap;gap:8px}.pmind-app .fb-btns .sug-btn{min-width:64px;text-align:center}.pmind-app .star-row{justify-content:center;align-items:center;gap:5px}
 .pmind-contact{font-size:13px;padding:10px 12px;background:white;border:1px solid #dfd6ef;border-radius:12px}.pmind-mail{display:inline-block;color:#5B2B8C;font-weight:700;text-decoration:underline;margin-top:4px}
 .pmind-app .cw-inp{min-width:0;font-size:16px}.pmind-footer{text-align:center;font-size:11px;padding:5px 8px;color:#6b7280;background:#fff;flex-shrink:0}.pmind-footer a{color:#5B2B8C;text-decoration:underline}
 .pmind-app button:focus-visible,.pmind-app a:focus-visible{outline:2px solid #E87722;outline-offset:2px}
