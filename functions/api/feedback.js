@@ -2,17 +2,33 @@ const FAQ_IDS=["faq-001","faq-002","faq-003","faq-004","faq-005","faq-006","faq-
 function validFeedback(p){
  return p&&typeof p==="object"&&!Array.isArray(p)&&Object.keys(p).sort().join(",")==="eventId,faqId,helpful,rating"&&typeof p.eventId==="string"&&/^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(p.eventId)&&FAQ_IDS.includes(p.faqId)&&(p.helpful===null||typeof p.helpful==="boolean")&&(p.rating===null||(Number.isInteger(p.rating)&&p.rating>=1&&p.rating<=5))&&(p.helpful!==null||p.rating!==null);
 }
-function reply(ok,status=200){return new Response(JSON.stringify({ok}),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer","Content-Security-Policy":"default-src 'none'; frame-ancestors 'none'"}});}
+function reply(ok,status=200,code){return new Response(JSON.stringify(code?{ok,code}:{ok}),{status,headers:{"Content-Type":"application/json; charset=utf-8","Cache-Control":"no-store","X-Content-Type-Options":"nosniff","Referrer-Policy":"no-referrer","Content-Security-Policy":"default-src 'none'; frame-ancestors 'none'"}});}
 export async function onRequest({request,env}){
  if(request.method!=="POST")return reply(false,405);
  if(request.headers.get("Origin")!==new URL(request.url).origin||!/^application\/json(?:;|$)/i.test(request.headers.get("Content-Type")||""))return reply(false,403);
- if(!env.FEEDBACK_URL||!env.FEEDBACK_SECRET||env.FEEDBACK_SECRET.length<32)return reply(false,503);
+ if(!env.FEEDBACK_URL||!env.FEEDBACK_SECRET||env.FEEDBACK_SECRET.length<32)return reply(false,503,"configuration");
  let p;try{const reader=request.body?.getReader();if(!reader)return reply(false,400);let len=0,raw="";const decoder=new TextDecoder();while(true){const {value,done}=await reader.read();if(done)break;len+=value.length;if(len>512){await reader.cancel();return reply(false,413);}raw+=decoder.decode(value,{stream:true});}raw+=decoder.decode();p=JSON.parse(raw);}catch{return reply(false,400);}
  if(!validFeedback(p))return reply(false,400);
+ let stage="upstream_post";
  try{
-  const target=new URL(env.FEEDBACK_URL);if(target.protocol!=="https:"||target.hostname!=="script.google.com"||!/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(target.pathname)||target.search||target.hash||target.port||target.username||target.password)return reply(false,503);
-  let res=await fetch(target.href,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({secret:env.FEEDBACK_SECRET,...p}),redirect:"manual"});
-  if(res.status===302||res.status===303){const next=new URL(res.headers.get("Location")||"",target);if(next.protocol!=="https:"||next.hostname!=="script.googleusercontent.com"||next.port||next.username||next.password)return reply(false,502);res=await fetch(next.href,{method:"GET",redirect:"error"});}
-  if(!res.ok)return reply(false,502);const result=await res.json();return result.ok===true?reply(true):reply(false,503);
- }catch{return reply(false,503);}
+  const target=new URL(env.FEEDBACK_URL);
+  if(target.protocol!=="https:"||target.hostname!=="script.google.com"||!/^\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(target.pathname)||target.search||target.hash||target.port||target.username||target.password)return reply(false,503,"configuration_url");
+  let res=await fetch(target.href,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({secret:env.FEEDBACK_SECRET,...p}),redirect:"manual"});
+  let previous=target;
+  for(let hop=0;[301,302,303,307,308].includes(res.status);hop++){
+   stage="upstream_redirect";
+   if(hop>=3||![301,302,303].includes(res.status))return reply(false,502,"redirect_status");
+   const location=res.headers.get("Location");if(!location)return reply(false,502,"redirect_missing");
+   const next=new URL(location,previous);
+   if(next.protocol!=="https:"||next.hostname!=="script.googleusercontent.com"||next.port||next.username||next.password)return reply(false,502,"redirect_target");
+   stage="upstream_get";
+   res=await fetch(next.href,{method:"GET",headers:{"Accept":"application/json"},redirect:"manual"});
+   previous=next;
+  }
+  if(!res.ok)return reply(false,502,"upstream_http_"+res.status);
+  stage="upstream_json";
+  const result=await res.json();
+  if(result?.ok!==true)return reply(false,503,"upstream_rejected");
+  return reply(true);
+ }catch{return reply(false,503,stage);}
 }
